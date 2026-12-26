@@ -26,3 +26,6 @@ empreintes testées ; la suivante (team22_PECHER) n'atteint que 0,409.
 
 ## Bonus : empreinte du coupable annotée
 ![Empreinte du coupable](coupable_annote.png)
+
+## Déchiffrement (Vigenère, clé LAVANDE)
+MESSAGE SECRET : IL FAUT TOUJOURS CONSERVER SA CLE PRIVEE ET JAMAIS LE SUJET DES AUTRES. LE CODE EST ZLABIA.
